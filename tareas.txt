@@ -1,0 +1,4 @@
+1|Comida|2026-05-29
+2|Almuerzo|2026-04-22
+3|comprar moto|2026-04-08
+4|comprar agua|2026-03-10
